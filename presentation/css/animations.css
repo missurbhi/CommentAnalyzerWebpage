@@ -1,0 +1,455 @@
+/* =====================================
+        FLOATING GLOW BLOBS
+===================================== */
+
+.blob{
+    animation: blobFloat 12s ease-in-out infinite;
+}
+
+.blob2{
+    animation-delay:2s;
+}
+
+.blob3{
+    animation-delay:4s;
+}
+
+@keyframes blobFloat{
+
+    0%{
+        transform:translate(0,0) scale(1);
+    }
+
+    25%{
+        transform:translate(40px,-30px) scale(1.08);
+    }
+
+    50%{
+        transform:translate(-20px,30px) scale(.95);
+    }
+
+    75%{
+        transform:translate(30px,20px) scale(1.05);
+    }
+
+    100%{
+        transform:translate(0,0) scale(1);
+    }
+
+}
+
+/* =====================================
+            HERO FLOAT
+===================================== */
+
+.dashboard-card{
+
+    animation:floatCard 5s ease-in-out infinite;
+
+}
+
+@keyframes floatCard{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+
+/* =====================================
+            BUTTON GLOW
+===================================== */
+
+.primary-btn{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.primary-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:40px;
+
+    height:250%;
+
+    background:rgba(255,255,255,.4);
+
+    transform:rotate(30deg);
+
+    left:-100px;
+
+    top:-80px;
+
+    transition:.8s;
+
+}
+
+.primary-btn:hover::before{
+
+    left:140%;
+
+}
+
+/* =====================================
+        NAVBAR LINK EFFECT
+===================================== */
+
+.navbar ul li a{
+
+    position:relative;
+
+}
+
+.navbar ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:#00D8FF;
+
+    transition:.4s;
+
+}
+
+.navbar ul li a:hover::after{
+
+    width:100%;
+
+}
+
+/* =====================================
+          CARD HOVER
+===================================== */
+
+.card{
+
+    transition:.45s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-12px) scale(1.03);
+
+}
+
+/* =====================================
+          HERO TITLE
+===================================== */
+
+.hero h1{
+
+    animation:titleFade 1.2s ease;
+
+}
+
+@keyframes titleFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =====================================
+          HERO PARAGRAPH
+===================================== */
+
+.hero p{
+
+    animation:textFade 1.6s ease;
+
+}
+
+@keyframes textFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =====================================
+        BADGE ANIMATION
+===================================== */
+
+.badge{
+
+    animation:badgeGlow 3s infinite alternate;
+
+}
+
+@keyframes badgeGlow{
+
+    from{
+
+        box-shadow:0 0 8px rgba(0,216,255,.25);
+
+    }
+
+    to{
+
+        box-shadow:0 0 30px rgba(0,216,255,.55);
+
+    }
+
+}
+
+/* =====================================
+          HERO STATS
+===================================== */
+
+.hero-stats div{
+
+    transition:.4s;
+
+}
+
+.hero-stats div:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 45px rgba(120,80,255,.35);
+
+}
+
+/* =====================================
+        DASHBOARD GLOW
+===================================== */
+
+.dashboard-card{
+
+    position:relative;
+
+}
+
+.dashboard-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-2px;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+    45deg,
+    #00D8FF,
+    #7F5CFF,
+    #FF4DD2,
+    #00D8FF);
+
+    z-index:-1;
+
+    filter:blur(25px);
+
+    opacity:.45;
+
+}
+
+/* =====================================
+        GLASS CARD
+===================================== */
+
+.glass-card{
+
+    transition:.45s;
+
+}
+
+.glass-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 60px rgba(110,70,255,.3);
+
+}
+
+/* =====================================
+          SECTION TITLE
+===================================== */
+
+.section-title h2{
+
+    position:relative;
+
+}
+
+.section-title h2::after{
+
+    content:"";
+
+    width:140px;
+
+    height:4px;
+
+    background:linear-gradient(
+    to right,
+    #00D8FF,
+    #8B5CFF);
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-18px;
+
+    transform:translateX(-50%);
+
+    border-radius:20px;
+
+}
+
+/* =====================================
+        GRID MOVEMENT
+===================================== */
+
+.grid{
+
+    animation:gridMove 20s linear infinite;
+
+}
+
+@keyframes gridMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(55px);
+
+    }
+
+}
+
+/* =====================================
+      SCROLL FADE EFFECT
+===================================== */
+
+.fade-up{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:1s;
+
+}
+
+.fade-up.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* =====================================
+      ICON ROTATE
+===================================== */
+
+.card i{
+
+    transition:.5s;
+
+}
+
+.card:hover i{
+
+    transform:rotate(12deg) scale(1.2);
+
+}
+
+/* =====================================
+       HERO IMAGE SHADOW
+===================================== */
+
+.dashboard-card{
+
+    box-shadow:
+    0 0 40px rgba(94,92,255,.3),
+    0 0 90px rgba(0,216,255,.15);
+
+}
+
+/* =====================================
+       SMOOTH APPEAR
+===================================== */
+
+section{
+
+    animation:appear 1.2s ease;
+
+}
+
+@keyframes appear{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

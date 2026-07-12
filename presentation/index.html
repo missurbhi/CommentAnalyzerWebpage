@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI YouTube Audience Insight Analyzer</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/animations.css">
+
+    <link rel="stylesheet"
+          href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Background -->
+
+    <div class="background">
+
+        <div class="grid"></div>
+
+        <div class="blob blob1"></div>
+
+        <div class="blob blob2"></div>
+
+        <div class="blob blob3"></div>
+
+    </div>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <i class="fa-solid fa-brain"></i>
+
+                <span>AI Audience Analyzer</span>
+
+            </div>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#overview">Overview</a></li>
+
+                <li><a href="#problem">Problem</a></li>
+
+                <li><a href="#workflow">Workflow</a></li>
+
+                <li><a href="#technology">Technology</a></li>
+
+                <li><a href="#architecture">Architecture</a></li>
+
+                <li><a href="#dashboard">Dashboard</a></li>
+
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-left">
+
+            <span class="badge">
+
+                AI Powered Audience Analytics
+
+            </span>
+
+            <h1>
+
+                Transform
+
+                <span>
+
+                    YouTube Comments
+
+                </span>
+
+                Into Actionable Insights
+
+            </h1>
+
+            <p>
+
+                An AI-powered platform that collects YouTube comments,
+                cleans the data, performs sentiment analysis,
+                identifies discussion themes,
+                and generates interactive audience insights
+                for businesses and content creators.
+
+            </p>
+
+            <div class="buttons">
+
+                <a href="#overview"
+                   class="primary-btn">
+
+                    Explore Project
+
+                </a>
+
+                <a href="#dashboard"
+                   class="secondary-btn">
+
+                    View Dashboard
+
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+
+                    <h2>1000+</h2>
+
+                    <p>Comments</p>
+
+                </div>
+
+                <div>
+
+                    <h2>95%</h2>
+
+                    <p>Accuracy</p>
+
+                </div>
+
+                <div>
+
+                    <h2>6+</h2>
+
+                    <p>Themes</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="dashboard-card">
+
+    <div class="dashboard-header">
+
+        <h3>AI Audience Dashboard</h3>
+
+        <p>Live Analytics Preview</p>
+
+    </div>
+
+    <canvas id="sentimentChart"></canvas>
+
+    <div class="analytics">
+
+        <div class="metric">
+
+            <h2>72%</h2>
+
+            <span>Positive</span>
+
+        </div>
+
+        <div class="metric">
+
+            <h2>18%</h2>
+
+            <span>Neutral</span>
+
+        </div>
+
+        <div class="metric">
+
+            <h2>10%</h2>
+
+            <span>Negative</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </section>
+
+    <!-- Project Overview -->
+
+    <section id="overview">
+
+        <div class="section-title">
+
+            <span>PROJECT OVERVIEW</span>
+
+            <h2>AI YouTube Audience Insight Analyzer</h2>
+
+        </div>
+
+        <div class="glass-card">
+
+            <p>
+
+                This application automatically extracts YouTube comments,
+                cleans noisy data,
+                classifies audience sentiment,
+                identifies recurring discussion themes,
+                and presents business insights through an interactive dashboard.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Problem -->
+
+    <section id="problem">
+
+        <div class="section-title">
+
+            <span>PROBLEM STATEMENT</span>
+
+            <h2>Understanding Audience Feedback is Difficult</h2>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-comments"></i>
+
+                <h3>Thousands of Comments</h3>
+
+                <p>
+
+                    Popular videos receive thousands of comments
+                    making manual analysis impossible.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h3>Time Consuming</h3>
+
+                <p>
+
+                    Reading every comment manually
+                    requires significant effort.
+
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+                <h3>Hidden Insights</h3>
+
+                <p>
+
+                    Valuable feedback remains buried
+                    inside massive discussions.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===================================== -->
+<!-- FEATURES -->
+<!-- ===================================== -->
+
+<section id="features">
+
+    <div class="section-title">
+
+        <span>CORE FEATURES</span>
+
+        <h2>Powerful AI Features</h2>
+
+        <p class="section-desc">
+
+            Our AI-powered platform automates the complete YouTube audience analysis
+            process—from collecting comments to generating actionable insights.
+
+        </p>
+
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-brands fa-youtube"></i>
+
+            </div>
+
+            <h3>Comment Collection</h3>
+
+            <p>
+
+                Extract YouTube comments securely using the YouTube Data API v3,
+                including likes, author details, replies, and timestamps.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-filter"></i>
+
+            </div>
+
+            <h3>Data Cleaning</h3>
+
+            <p>
+
+                Remove spam, duplicates, URLs, emojis, empty comments,
+                and unnecessary symbols before AI processing.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-face-smile"></i>
+
+            </div>
+
+            <h3>Sentiment Analysis</h3>
+
+            <p>
+
+                Detect Positive, Negative, and Neutral sentiments
+                using Natural Language Processing models.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-layer-group"></i>
+
+            </div>
+
+            <h3>Theme Detection</h3>
+
+            <p>
+
+                Automatically classify discussions into
+                Appreciation, Criticism, Suggestions,
+                Questions, Personal Experiences,
+                and General Discussion.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+            </div>
+
+            <h3>Audience Insights</h3>
+
+            <p>
+
+                Identify common concerns,
+                audience interests,
+                recommendations,
+                and trending topics.
+
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">
+
+                <i class="fa-solid fa-chart-column"></i>
+
+            </div>
+
+            <h3>Interactive Dashboard</h3>
+
+            <p>
+
+                Visualize analytics through
+                beautiful Pie Charts,
+                Bar Charts,
+                KPIs,
+                and AI-generated reports.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- AI WORKFLOW -->
+<!-- ===================================== -->
+
+<section id="workflow">
+
+    <div class="section-title">
+
+        <span>PROJECT WORKFLOW</span>
+
+        <h2>How the AI System Works</h2>
+
+        <p class="section-desc">
+
+            Our system follows a complete end-to-end AI pipeline that collects,
+            processes, analyzes and visualizes YouTube audience feedback.
+
+        </p>
+
+    </div>
+
+    <div class="workflow-container">
+
+        <div class="workflow-card">
+
+            <div class="workflow-number">01</div>
+
+            <div class="workflow-icon">
+                <i class="fa-brands fa-youtube"></i>
+            </div>
+
+            <h3>YouTube Video</h3>
+
+            <p>
+                User enters a YouTube video URL for analysis.
+            </p>
+
+        </div>
+
+        <div class="arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+        </div>
+
+        <div class="workflow-card">
+
+            <div class="workflow-number">02</div>
+
+            <div class="workflow-icon">
+                <i class="fa-solid fa-cloud-arrow-down"></i>
+            </div>
+
+            <h3>Comment Collection</h3>
+
+            <p>
+                Extract comments and metadata using the YouTube Data API.
+            </p>
+
+        </div>
+
+        <div class="arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+        </div>
+
+        <div class="workflow-card">
+
+            <div class="workflow-number">03</div>
+
+            <div class="workflow-icon">
+                <i class="fa-solid fa-broom"></i>
+            </div>
+
+            <h3>Data Cleaning</h3>
+
+            <p>
+                Remove duplicates, spam, emojis, URLs and empty comments.
+            </p>
+
+        </div>
+
+        <div class="arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+        </div>
+
+        <div class="workflow-card">
+
+            <div class="workflow-number">04</div>
+
+            <div class="workflow-icon">
+                <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <h3>AI Processing</h3>
+
+            <p>
+                Perform sentiment analysis and theme classification using NLP.
+            </p>
+
+        </div>
+
+        <div class="arrow">
+            <i class="fa-solid fa-arrow-right"></i>
+        </div>
+
+        <div class="workflow-card">
+
+            <div class="workflow-number">05</div>
+
+            <div class="workflow-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <h3>Audience Insights</h3>
+
+            <p>
+                Display charts, reports and recommendations through an interactive dashboard.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- TECHNOLOGY STACK -->
+<!-- ===================================== -->
+
+<section id="technology">
+
+    <div class="section-title">
+
+        <span>TECHNOLOGY STACK</span>
+
+        <h2>Technologies Used</h2>
+
+        <p class="section-desc">
+
+            The project combines Python, Artificial Intelligence, Natural Language
+            Processing, Data Visualization and YouTube APIs to analyze audience
+            feedback efficiently.
+
+        </p>
+
+    </div>
+
+    <div class="tech-grid">
+
+        <div class="tech-card">
+
+            <i class="fa-brands fa-python"></i>
+
+            <h3>Python</h3>
+
+            <p>
+
+                Core programming language used to build the complete AI
+                application.
+
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-table"></i>
+
+            <h3>Pandas</h3>
+
+            <p>
+
+                Data manipulation, cleaning and preprocessing of YouTube comments.
+
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-calculator"></i>
+
+            <h3>NumPy</h3>
+
+            <p>
+
+                Numerical computations and efficient array processing.
+
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-brain"></i>
+
+            <h3>Transformers</h3>
+
+            <p>
+
+                AI-based sentiment analysis using pretrained NLP models.
+
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            <h3>Sentence Transformers</h3>
+
+            <p>
+
+                Generate embeddings to identify similar discussion topics.
+
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-diagram-project"></i>
+
+            <h3>Scikit-Learn</h3>
+
+            <p>
+
+                Clustering and machine learning algorithms for theme detection.
+
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-brands fa-youtube"></i>
+
+            <h3>YouTube API</h3>
+
+            <p>
+
+                Fetch comments and metadata directly from YouTube videos.
+
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-chart-pie"></i>
+
+            <h3>Plotly</h3>
+
+            <p>
+
+                Interactive charts for sentiment analysis and audience insights.
+
+            </p>
+
+        </div>
+
+        <div class="tech-card">
+
+            <i class="fa-solid fa-display"></i>
+
+            <h3>Streamlit</h3>
+
+            <p>
+
+                Build an interactive dashboard for real-time visualization.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- SYSTEM ARCHITECTURE -->
+<!-- ===================================== -->
+
+<section id="architecture">
+
+    <div class="section-title">
+
+        <span>SYSTEM ARCHITECTURE</span>
+
+        <h2>Project Architecture</h2>
+
+        <p class="section-desc">
+
+            The system follows a modular pipeline where every module performs
+            a specific task before forwarding processed data to the next stage.
+
+        </p>
+
+    </div>
+
+    <div class="architecture">
+
+        <!-- Row 1 -->
+
+        <div class="arch-box">
+
+            <i class="fa-brands fa-youtube"></i>
+
+            <h3>YouTube Video</h3>
+
+            <p>User enters a YouTube video URL.</p>
+
+        </div>
+
+        <div class="connector">
+            <i class="fa-solid fa-arrow-right"></i>
+        </div>
+
+        <div class="arch-box">
+
+            <i class="fa-solid fa-cloud-arrow-down"></i>
+
+            <h3>YouTube API</h3>
+
+            <p>Collect comments and metadata.</p>
+
+        </div>
+
+        <div class="connector">
+            <i class="fa-solid fa-arrow-right"></i>
+        </div>
+
+        <div class="arch-box">
+
+            <i class="fa-solid fa-database"></i>
+
+            <h3>Dataset</h3>
+
+            <p>Store extracted comments.</p>
+
+        </div>
+
+    </div>
+
+    <div class="vertical-arrow">
+
+        <i class="fa-solid fa-arrow-down"></i>
+
+    </div>
+
+    <div class="architecture">
+
+        <div class="arch-box">
+
+            <i class="fa-solid fa-filter"></i>
+
+            <h3>Data Cleaning</h3>
+
+            <p>
+
+                Remove spam, duplicates, emojis,
+                URLs and empty comments.
+
+            </p>
+
+        </div>
+
+        <div class="connector">
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </div>
+
+        <div class="arch-box">
+
+            <i class="fa-solid fa-brain"></i>
+
+            <h3>Sentiment Analysis</h3>
+
+            <p>
+
+                Classify comments into Positive,
+                Neutral and Negative.
+
+            </p>
+
+        </div>
+
+        <div class="connector">
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </div>
+
+        <div class="arch-box">
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            <h3>Theme Detection</h3>
+
+            <p>
+
+                Detect Appreciation,
+                Criticism,
+                Suggestions,
+                Questions,
+                Experiences.
+
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="vertical-arrow">
+
+        <i class="fa-solid fa-arrow-down"></i>
+
+    </div>
+
+    <div class="architecture">
+
+        <div class="arch-box">
+
+            <i class="fa-solid fa-lightbulb"></i>
+
+            <h3>Audience Insights</h3>
+
+            <p>
+
+                Generate recommendations,
+                trends and FAQs.
+
+            </p>
+
+        </div>
+
+        <div class="connector">
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </div>
+
+        <div class="arch-box">
+
+            <i class="fa-solid fa-chart-pie"></i>
+
+            <h3>Interactive Dashboard</h3>
+
+            <p>
+
+                Pie Charts,
+                Theme Charts,
+                KPIs,
+                Reports.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================== -->
+<!-- AI ANALYTICS DASHBOARD -->
+<!-- ===================================== -->
+
+<section id="dashboard">
+
+    <div class="section-title">
+
+        <span>LIVE ANALYTICS</span>
+
+        <h2>AI Audience Analytics Dashboard</h2>
+
+        <p class="section-desc">
+
+            The dashboard summarizes audience sentiment, discussion themes,
+            frequently asked questions, recommendations, and overall viewer
+            engagement through interactive visualizations.
+
+        </p>
+
+    </div>
+
+    <!-- KPI Cards -->
+
+    <div class="dashboard-stats">
+
+        <div class="dashboard-stat">
+
+            <i class="fa-solid fa-comments"></i>
+
+            <h2>1,248</h2>
+
+            <p>Total Comments</p>
+
+        </div>
+
+        <div class="dashboard-stat">
+
+            <i class="fa-solid fa-face-smile"></i>
+
+            <h2>72%</h2>
+
+            <p>Positive Sentiment</p>
+
+        </div>
+
+        <div class="dashboard-stat">
+
+            <i class="fa-solid fa-layer-group"></i>
+
+            <h2>6</h2>
+
+            <p>Detected Themes</p>
+
+        </div>
+
+        <div class="dashboard-stat">
+
+            <i class="fa-solid fa-circle-question"></i>
+
+            <h2>85</h2>
+
+            <p>Questions Found</p>
+
+        </div>
+
+    </div>
+
+    <!-- Charts -->
+
+    <div class="dashboard-grid">
+
+ 
+
+        <div class="chart-card">
+
+            <h3>Theme Distribution</h3>
+
+            <canvas id="themeChart"></canvas>
+
+        </div>
+
+         <div class="chart-card">
+
+            <h3>Comment Activity</h3>
+
+            <canvas id="timelineChart"></canvas>
+
+        </div>
+
+
+       </div>
+
+    <div class="dashboard-grid">
+
+        <div class="insight-card">
+
+            <h3>AI Generated Insights</h3>
+
+            <ul>
+
+                <li>✅ Most viewers appreciated the video explanation.</li>
+
+                <li>📈 Positive comments dominate the discussion.</li>
+
+                <li>❓ Many users requested more real-world examples.</li>
+
+                <li>💡 Suggested creating a follow-up tutorial.</li>
+
+                <li>🔥 Highest engagement occurred in the first week.</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- APPLICATION SCREENSHOTS -->
+<!-- ===================================== -->
+
+<section id="screenshots">
+
+    <div class="section-title">
+
+        <span>APPLICATION WALKTHROUGH</span>
+
+        <h2>Project Screenshots</h2>
+
+        <p class="section-desc">
+
+            These screenshots demonstrate the real execution of the AI YouTube
+            Comment Analyzer, including data cleaning, sentiment analysis,
+            audience insights, and dashboard visualization.
+
+        </p>
+
+    </div>
+
+    <div class="gallery">
+
+        <div class="gallery-card">
+
+            <img src="images/sample-comments.png" alt="Sample Comments">
+
+            <div class="gallery-content">
+
+                <h3>Data Cleaning Module</h3>
+
+                <p>
+                    Displays the original comments alongside cleaned comments
+                    after removing emojis, URLs, duplicate text and unnecessary
+                    characters.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-card">
+
+            <img src="images/audience-mood.png" alt="Audience Mood">
+
+            <div class="gallery-content">
+
+                <h3>Audience Mood Analysis</h3>
+
+                <p>
+                    Shows the sentiment distribution generated using AI models,
+                    classifying comments into Positive, Neutral and Negative.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+    <!-- More sections will be added -->
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+    <script src="js/charts.js"></script>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

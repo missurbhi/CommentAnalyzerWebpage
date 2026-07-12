@@ -1,0 +1,370 @@
+/* ===========================
+      LARGE LAPTOPS
+=========================== */
+
+@media (max-width: 1200px){
+
+    .hero{
+
+        gap:50px;
+
+    }
+
+    .hero h1{
+
+        font-size:58px;
+
+    }
+
+    .navbar ul{
+
+        gap:22px;
+
+    }
+
+}
+
+/* ===========================
+          TABLETS
+=========================== */
+
+@media (max-width:992px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        padding:20px;
+
+    }
+
+    .navbar ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+    }
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding-top:180px;
+
+    }
+
+    .hero-left{
+
+        width:100%;
+
+    }
+
+    .hero-right{
+
+        width:100%;
+
+    }
+
+    .buttons{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    .hero-stats{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    .cards{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .section-title h2{
+
+        font-size:42px;
+
+    }
+
+}
+
+/* ===========================
+         MOBILE
+=========================== */
+
+@media (max-width:768px){
+
+    section{
+
+        padding:90px 25px;
+
+    }
+
+    .hero{
+
+        padding-top:180px;
+
+    }
+
+    .hero h1{
+
+        font-size:42px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .badge{
+
+        font-size:13px;
+
+    }
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hero-stats{
+
+        flex-direction:column;
+
+    }
+
+    .dashboard-card{
+
+        padding:20px;
+
+    }
+
+    .section-title h2{
+
+        font-size:34px;
+
+    }
+
+    .glass-card{
+
+        padding:25px;
+
+    }
+
+}
+
+/* ===========================
+      SMALL MOBILE
+=========================== */
+
+@media (max-width:576px){
+
+    .navbar{
+
+        width:95%;
+
+        border-radius:15px;
+
+    }
+
+    .navbar ul{
+
+        display:none;
+    }
+
+    .logo{
+
+        font-size:20px;
+
+    }
+
+    .github-btn{
+
+        padding:10px 22px;
+
+        font-size:14px;
+
+    }
+
+    .hero{
+
+        min-height:auto;
+
+        padding-top:160px;
+
+    }
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+        width:100%;
+
+    }
+
+    .primary-btn,
+
+    .secondary-btn{
+
+        width:100%;
+
+        text-align:center;
+
+    }
+
+    .hero-stats h2{
+
+        font-size:30px;
+
+    }
+
+    .section-title span{
+
+        font-size:12px;
+
+    }
+
+    .section-title h2{
+
+        font-size:28px;
+
+    }
+
+    .card{
+
+        padding:25px;
+
+    }
+
+    @media(max-width:992px){
+
+.feature-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.section-desc{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.feature-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:1100px){
+
+.workflow-container{
+
+flex-direction:column;
+
+}
+
+.arrow{
+
+transform:rotate(90deg);
+
+}
+
+}
+@media(max-width:992px){
+
+.tech-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.tech-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+}
+
+@media(max-width:1200px){
+
+.architecture{
+
+flex-direction:column;
+
+}
+
+.connector{
+
+transform:rotate(90deg);
+
+}
+
+}
+
+@media(max-width:992px){
+
+.dashboard-stats{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.dashboard-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.dashboard-stats{
+
+grid-template-columns:1fr;
+
+}
+
+}
+@media(max-width:900px){
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+}
